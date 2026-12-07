@@ -1,2 +1,3 @@
-# Presentation de A
-Je suis A et je presente mon travail.
+Nom : Dupont
+Filière : Informatique
+Langage préféré : Python
